@@ -75,3 +75,10 @@ A results-driven Full Stack Web Developer and DevOps Engineer with over 5 years 
 
 - [**AWS Solutions Architect – Associate**](https://www.credly.com/badges/2881820b-f6ac-4c28-91d2-98696638f481/linked_in_profile) (Issued: Nov 2023)
 - [**Terraform Associate (003)**](https://www.credly.com/badges/1f4a0185-3a06-41df-ae69-867cfbee5d77/public_url) (Issued: Nov 2023)
+
+--- 
+
+## ⚡Highlights
+![alt text](https://github-readme-stats-sigma-five.vercel.app/api?username=VVB2&show_icons=true&theme=tokyonight&include_all_commits=true&custom_title=Vinod's%20GitHub%20stats)
+
+![alt text](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=VVB2&theme=tokyonight&layout=compact&custom_title=Most%20used%20languages)
