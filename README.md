@@ -1,78 +1,77 @@
-# नमस्ते 🙏, I'm Vinod Vaman Bhat
+# Hi there 👋, I'm Vinod Vaman Bhat
+
+A results-driven Full Stack Web Developer and DevOps Engineer with over 5 years of experience. I specialize in building and deploying robust, scalable applications and optimizing development pipelines.
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinod-bhat-5267641b5/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinodvamanbhat@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://snazzy-tartufo-6f8f42.netlify.app)
+[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VVB2)
+
+---
 
 ## 📝 About Me
 
-### I'm a Student, Developer, Cricketer, and Gamer!
-
--   🔭 I’m currently working on Full Stack Web Apps
--   🌱 I’m currently learning Kubernetes, AWS
--   👯 I’m looking to collaborate on ReactJs
--   🤔 I’m looking for help with DevOps
--   🥅 2023 Goals: Contribute more to Open Source projects
--   💬 Ask me about Anything
--   📫 How to reach me:[![LinkedIn](https://img.shields.io/badge/LinkedIn-vinodvamanbhat-blue?logo=Linkedin&logoColor=blue&labelColor=black)](https://www.linkedin.com/in/vinod-bhat-5267641b5/)
+-   🔭 I’m currently working as a **Software Engineer - Backend** at **Quantiphi**.
+-   🌱 My current focus is on enhancing backend functionality and scalability for various applications, and improving data privacy through secure, cross-platform solutions.
+-   👯 I’m looking to collaborate on open-source projects related to DevOps, AI, and cross-platform desktop applications.
+-   📫 You can reach me at: **vinodvamanbhat@gmail.com**
 -   😄 Pronouns: He/Him
--   ⚡ Fun fact: I love to play video games 🎮
+
+---
 
 ## 💼 Tech Stack
 
-### 🔬 CI
-![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)![JavaScript](https://img.shields.io/badge/-javascript-F7DF1E?&style=for-the-badge&logo=javascript&logoColor=black)![SQL](https://img.shields.io/badge/sql-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-### 🕓 Version Control
-![Git](https://img.shields.io/badge/-Git-F05032?&style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+### 🌐 Web Technologies
+![React](https://img.shields.io/badge/-ReactJS-grey?&style=for-the-badge&logo=react&logoColor=61DAFB)![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+### ☁️ Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### 💾 Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)![NeDB](https://img.shields.io/badge/NeDB-grey.svg?style=for-the-badge)
 
-### 📚 Frameworks, Platforms and Libraries
-![React](https://img.shields.io/badge/-ReactJS-grey?&style=for-the-badge&logo=react&logoColor=61DAFB) 
-![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white) 
-![CSS](https://img.shields.io/badge/-css3-1572B6?&style=for-the-badge&logo=css3&logoColor=white) 
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Eslint](https://img.shields.io/badge/eslint-3A33D1?style=for-the-badge&logo=eslint&logoColor=white) 
-![Prettier](https://img.shields.io/badge/prettier-1A2C34?style=for-the-badge&logo=prettier&logoColor=F7BA3E)
+### 🛠️ Other Tools
+![Git](https://img.shields.io/badge/-Git-F05032?&style=for-the-badge&logo=git&logoColor=white)![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9)
 
-### ☁️ Hosting/SaaS
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) 
+---
 
-### 💻 IDEs/Editors
-![VS Code](https://img.shields.io/badge/-VSCode-007ACC?&style=for-the-badge&logo=visual-studio-code&logoColor=white) 
+## 🚀 Experience
 
-### 📋 Languages
-![JavaScript](https://img.shields.io/badge/-javascript-F7DF1E?&style=for-the-badge&logo=javascript&logoColor=black) 
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+**Quantiphi** | Software Engineer - Backend (_Mar 2024 - Present_)
+- I develop and maintain high-performance RESTful APIs using Python and NodeJS, enhancing backend functionality and scalability for various applications.
+- I have also architected and implemented a cross-platform Electron application for secure local storage of user prompts and responses, improving data privacy and user control.
 
-### 🎛️ Operating System
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+**ZEEVE** | GitHub Winter Externship + DevOps Intern (_Jan 2022 - Apr 2022_)
+- I engineered and optimized DevOps pipelines by implementing GitLab runners to automate Docker image deployment to AWS ECR and update EKS clusters, which significantly streamlined the CI/CD process.
+- I also wrote and reviewed YAML configurations for infrastructure-as-code, contributing to robust and maintainable pipeline automation.
 
-### 🧪 Testing
-![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+---
 
-## Highlights
+## 🏆 Projects
 
-![Vinod's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=VVB2&show_icons=true&theme=tokyonight&include_all_commits=true&custom_title=Vinod's GitHub stats)
+**Codeaira Platform (AI Chat Assistant & Desktop Application)**
+- Led the full-stack development of an internal AI Chat Assistant web platform, which enhanced employee productivity by integrating AI capabilities.
+- Developed a complementary cross-platform Electron desktop application for the local, secure storage of user data.
+- **Technologies:** Python, NodeJS, Firebase, Docker, GitLab, GCP, Electron, NeDB
 
-[![Mini Project](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=VVB2&repo=mini_project&theme=tokyonight)](https://github.com/VVB2/mini_project)
-[![Mocktest](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=VVB2&repo=Mocktest&theme=tokyonight)](https://github.com/VVB2/MockTest)
-[![VisitorsLog](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=VVB2&repo=VisitorsLog&theme=tokyonight)](https://github.com/VVB2/VisitorsLog)
-[![Library Management System](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=VVB2&repo=Library_Management_System&theme=tokyonight)](https://github.com/VVB2/Library_Management_System)
+**Coinbase - AI Tutor**
+- Developed an AI-driven training platform for Coinbase customer support, simulating real-life scenarios for agent skill development.
+- Architected and implemented a conversational AI agent using Dialogflow Playbooks to mimic customer interactions.
+- **Technologies:** Python, Flask, Dialogflow Playbooks, Snowflake, GitHub, AWS
 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=VVB2&theme=tokyonight&layout=compact&custom_title=Most used languages)
+---
 
-[![Vinod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=VVB&theme=tokyonight)](https://wakatime.com/@VVB)
+## 🎓 Education
+
+**Xavier Institute of Engineering** | Mumbai, India (_Jun 2019 - Jun 2023_)
+- Bachelor of Engineering in Information Technology
+- GPA: 8.32
+
+---
+
+## 🏅 Certifications
+
+- [**AWS Solutions Architect – Associate**](https://www.credly.com/badges/2881820b-f6ac-4c28-91d2-98696638f481/linked_in_profile) (Issued: Nov 2023)
+- [**Terraform Associate (003)**](https://www.credly.com/badges/1f4a0185-3a06-41df-ae69-867cfbee5d77/public_url) (Issued: Nov 2023)
