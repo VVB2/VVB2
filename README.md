@@ -89,7 +89,7 @@ Bachelor of Engineering in Information Technology · GPA 8.32
 
 <div align="center">
 
-<img height="165" alt="Vinod's GitHub stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=VVB2&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&custom_title=GitHub%20Stats" />
-<img height="165" alt="Most used languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=VVB2&theme=tokyonight&layout=compact&hide_border=true&custom_title=Most%20Used%20Languages" />
+<img height="165" alt="Vinod's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=VVB2&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&custom_title=GitHub%20Stats" />
+<img height="165" alt="Top languages by repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VVB2&theme=tokyonight" />
 
 </div>
